@@ -1,0 +1,120 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ccc;
+    }
+
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+
+    .product {
+      border: 1px solid #ccc;
+      margin: 10px;
+      width: 300px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding-bottom: 15px;
+    }
+
+    .img_con {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #f0f0f0;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .img_con img {
+      width: 250px;
+      height: 200px;
+      object-fit: contain;
+      margin: auto;
+    }
+
+    .img_con button {
+      background-color: transparent;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+      padding: 10px;
+    }
+
+    .card_footer {
+      text-align: center;
+      padding: 10px;
+    }
+
+    .addToCartBtn {
+      border-radius: 5px;
+      font-size: 16px;
+      padding: 6px 12px;
+      border: 1px solid black;
+      background: white;
+      cursor: pointer;
+    }
+
+    .cart {
+      display: none;
+    }
+
+    .cart.show {
+      display: block;
+    }
+
+    .cart_item {
+      border: 1px solid black;
+      margin: 10px;
+      padding: 15px;
+      width: 400px;
+      background: white;
+      border-radius: 6px;
+    }
+
+    .cart_item span {
+      margin-right: 20px;
+    }
+
+    .cart_item button {
+      margin: 0 3px;
+      cursor: pointer;
+    }
+
+    #checkoutBtn {
+      margin: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #cartBtn {
+      width: 80px;
+      background-color: transparent;
+      color: white;
+      font-size: 18px;
+      border-radius: 10px;
+      border: 1px solid white;
+      padding: 6px;
+      cursor: pointer;
+    }
+
+    #cartBtn:hover {
+      background-color: #4f4e4e;
+    }
